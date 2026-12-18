@@ -1,7 +1,7 @@
 # Efficient AI 论文检索
 
 Efficient AI 论文的成本知识地图与检索页，部署在 GitHub Pages：
-<https://orion-dh.github.io/Efficient-AI/>
+<https://orion2ai.github.io/Efficient-AI/>
 
 ## 页面功能
 
